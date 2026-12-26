@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10182d">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/style.css">
+  <title>Mohamed Alamir Albadawy AI</title>
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="mark">MA</div>
+      <h1>𝑴𝒐𝒉𝒂𝒎𝒆𝒅 𝑨𝒍𝒂𝒎𝒊𝒓<br><span>𝑨𝒍𝒃𝒂𝒅𝒂𝒘𝒚 AI</span></h1>
+      <p>مساعدك الذكي</p>
+    </header>
+    <section class="panel">
+      <label for="access">رمز الدخول (إذا طُلب منك)</label>
+      <input id="access" type="password" placeholder="رمز الدخول">
+      <div id="chat" class="chat" aria-live="polite">
+        <div class="bubble bot">أهلاً بك! اكتب سؤالك وسأساعدك عندما يتم تفعيل الخدمة.</div>
+      </div>
+      <form id="form">
+        <textarea id="message" rows="2" placeholder="اكتب رسالتك هنا..." required></textarea>
+        <button type="submit">إرسال</button>
+      </form>
+      <small id="status">نسخة أولية — يلزم إعداد الخادم ومفتاح API لتفعيل الردود.</small>
+    </section>
+    <footer>صُنع لمشروع Albadawy AI</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
